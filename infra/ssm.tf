@@ -1,5 +1,5 @@
-# Placeholders only. Terraform creates the parameters; the owner loads the real
-# values with `aws ssm put-parameter --overwrite` and Terraform never sees them.
+# Placeholders; real values are loaded with `aws ssm put-parameter --overwrite`. ignore_changes
+# stops overwrites, but a refresh still reads the values into state (see README.md).
 locals {
   secret_parameters = {
     app_id  = "/expenses-tracker/enablebanking/app-id"
