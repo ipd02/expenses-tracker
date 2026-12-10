@@ -1,5 +1,7 @@
 # Threat model (draft)
 
+Project closed on 2026-12-10 before phases 8 and 9. T6 did not hold on the developer machine: parameter values, including the private key, were read into the local Terraform state.
+
 Initial draft from phase 0. Revisited and tested in phase 9; every threat is `untested` until then.
 
 ## Assets

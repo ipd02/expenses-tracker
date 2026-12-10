@@ -2,6 +2,8 @@
 
 Orchestrator log. No secrets, account IDs or real data here.
 
+**Project closed on 2026-12-10.** Phases 0 to 5 were completed, the Phase 6 app (6a) was merged, hosting (6b) was never fully deployed, and phases 7 to 10 were not started. All 61 Terraform resources were destroyed, the bank sessions revoked and the local keys deleted. The sections below are the history, not the current state.
+
 | Phase | Status | PR |
 |---|---|---|
 | 0 Tooling and guardrails | Merged | #1 |
