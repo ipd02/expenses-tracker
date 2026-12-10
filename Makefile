@@ -1,6 +1,6 @@
 PY := .venv/bin
 
-.PHONY: setup lint typecheck test tf-fmt tf-validate secrets check connect-bank
+.PHONY: setup lint typecheck test tf-fmt tf-validate secrets check connect-bank deploy-web
 
 setup:
 	python3.12 -m venv .venv
@@ -29,6 +29,9 @@ tf-plan tf-apply tf-destroy:
 
 connect-bank:
 	AWS_PROFILE=expenses AWS_REGION=eu-west-1 scripts/connect_bank.sh
+
+deploy-web:
+	AWS_PROFILE=expenses AWS_REGION=eu-west-1 scripts/deploy_web.sh
 
 secrets:
 	gitleaks detect --source . --config .gitleaks.toml

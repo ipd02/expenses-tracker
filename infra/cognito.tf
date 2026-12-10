@@ -83,8 +83,8 @@ resource "aws_cognito_user_pool_client" "web" {
   allowed_oauth_flows                  = ["code"]
   allowed_oauth_scopes                 = ["openid", "email"]
   supported_identity_providers         = ["COGNITO"]
-  callback_urls                        = ["http://localhost:5173/"]
-  logout_urls                          = ["http://localhost:5173/"]
+  callback_urls                        = ["http://localhost:5173/", "https://${aws_cloudfront_distribution.web.domain_name}/"]
+  logout_urls                          = ["http://localhost:5173/", "https://${aws_cloudfront_distribution.web.domain_name}/"]
 
   explicit_auth_flows = ["ALLOW_USER_AUTH", "ALLOW_REFRESH_TOKEN_AUTH"]
 
