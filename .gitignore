@@ -30,3 +30,4 @@ web/dist/
 .mypy_cache/
 .ruff_cache/
 build/
+web/public/config.json
